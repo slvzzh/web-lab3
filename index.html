@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2048</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>2048</h1>
+
+<div class="top-bar">
+  <div class="score-box"><small>Очки</small><span id="score">0</span></div>
+  <button id="btn-undo">↶ Отменить ход</button>
+  <button id="btn-new">Новая игра</button>
+  <button id="btn-leaders">🏆 Лидеры</button>
+</div>
+
+<div class="board-wrapper">
+  <div id="board"></div>
+  <div id="game-over-overlay">
+    <div id="game-over-msg">Игра окончена!</div>
+    <div id="save-block">
+      <input type="text" id="player-name" placeholder="Ваше имя" maxlength="20">
+      <button id="btn-save-score">Сохранить результат</button>
+    </div>
+    <button id="btn-restart-overlay">Начать заново</button>
+  </div>
+</div>
+
+<div id="controls">
+  <div class="row"><button data-dir="up">▲</button></div>
+  <div class="row">
+    <button data-dir="left">◀</button>
+    <button data-dir="down">▼</button>
+    <button data-dir="right">▶</button>
+  </div>
+</div>
+
+<div id="modal">
+  <div class="modal-content">
+    <h2>Таблица лидеров (топ-10)</h2>
+    <table>
+      <thead>
+        <tr><th>Имя</th><th>Очки</th><th>Дата</th></tr>
+      </thead>
+      <tbody id="leaders-body"></tbody>
+    </table>
+    <button id="btn-close-modal" style="margin-top:12px;">Закрыть</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
